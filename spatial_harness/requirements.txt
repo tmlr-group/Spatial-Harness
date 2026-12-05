@@ -1,0 +1,18 @@
+# The main environment: the three entries and dataset preparation (Python 3.12). Versions are
+# the ones the paper's runs used. The model server and the vision services run in their own
+# environments (see README.md).
+fastmcp==4.1.5
+fire==0.7.1
+huggingface_hub  # dataset and model downloads
+mujoco==3.17.0
+numpy==2.5.4
+omegaconf==2.4.0
+openai==3.42.1
+opencv-python-headless==5.0.0.93
+pandas==2.2.3
+pillow==12.2.0
+pyarrow==22.0.0
+pydantic==2.14.2
+pyyaml==6.0.3
+requests==2.34.2
+scipy==1.18.1

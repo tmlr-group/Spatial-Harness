@@ -1,0 +1,3536 @@
+{
+  "answer_order_algorithm": "balanced-orig-rev-category-seed-x1009-plus-7",
+  "category_order": [
+    "action_consequence",
+    "ego_movement",
+    "obj_movement",
+    "goal_aim",
+    "perspective"
+  ],
+  "dataset_repo": "array/SAT",
+  "per_category": 100,
+  "records": [
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 42,
+      "id": "sat_val_action_consequence_42_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 127,
+      "id": "sat_val_action_consequence_127_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 135,
+      "id": "sat_val_action_consequence_135_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 158,
+      "id": "sat_val_action_consequence_158_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 168,
+      "id": "sat_val_action_consequence_168_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 218,
+      "id": "sat_val_action_consequence_218_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 225,
+      "id": "sat_val_action_consequence_225_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 274,
+      "id": "sat_val_action_consequence_274_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 329,
+      "id": "sat_val_action_consequence_329_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 349,
+      "id": "sat_val_action_consequence_349_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 356,
+      "id": "sat_val_action_consequence_356_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 398,
+      "id": "sat_val_action_consequence_398_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 401,
+      "id": "sat_val_action_consequence_401_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 449,
+      "id": "sat_val_action_consequence_449_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 468,
+      "id": "sat_val_action_consequence_468_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 471,
+      "id": "sat_val_action_consequence_471_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 490,
+      "id": "sat_val_action_consequence_490_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 510,
+      "id": "sat_val_action_consequence_510_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 520,
+      "id": "sat_val_action_consequence_520_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 563,
+      "id": "sat_val_action_consequence_563_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 612,
+      "id": "sat_val_action_consequence_612_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 691,
+      "id": "sat_val_action_consequence_691_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 704,
+      "id": "sat_val_action_consequence_704_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 757,
+      "id": "sat_val_action_consequence_757_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 777,
+      "id": "sat_val_action_consequence_777_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 793,
+      "id": "sat_val_action_consequence_793_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 794,
+      "id": "sat_val_action_consequence_794_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 829,
+      "id": "sat_val_action_consequence_829_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 915,
+      "id": "sat_val_action_consequence_915_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 961,
+      "id": "sat_val_action_consequence_961_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1023,
+      "id": "sat_val_action_consequence_1023_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1027,
+      "id": "sat_val_action_consequence_1027_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1032,
+      "id": "sat_val_action_consequence_1032_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1040,
+      "id": "sat_val_action_consequence_1040_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1052,
+      "id": "sat_val_action_consequence_1052_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1061,
+      "id": "sat_val_action_consequence_1061_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1064,
+      "id": "sat_val_action_consequence_1064_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1087,
+      "id": "sat_val_action_consequence_1087_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1115,
+      "id": "sat_val_action_consequence_1115_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1121,
+      "id": "sat_val_action_consequence_1121_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1138,
+      "id": "sat_val_action_consequence_1138_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1191,
+      "id": "sat_val_action_consequence_1191_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1199,
+      "id": "sat_val_action_consequence_1199_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1290,
+      "id": "sat_val_action_consequence_1290_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1291,
+      "id": "sat_val_action_consequence_1291_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1305,
+      "id": "sat_val_action_consequence_1305_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1308,
+      "id": "sat_val_action_consequence_1308_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1318,
+      "id": "sat_val_action_consequence_1318_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1350,
+      "id": "sat_val_action_consequence_1350_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1365,
+      "id": "sat_val_action_consequence_1365_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1409,
+      "id": "sat_val_action_consequence_1409_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1423,
+      "id": "sat_val_action_consequence_1423_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1531,
+      "id": "sat_val_action_consequence_1531_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1535,
+      "id": "sat_val_action_consequence_1535_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1576,
+      "id": "sat_val_action_consequence_1576_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1632,
+      "id": "sat_val_action_consequence_1632_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1651,
+      "id": "sat_val_action_consequence_1651_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1668,
+      "id": "sat_val_action_consequence_1668_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1718,
+      "id": "sat_val_action_consequence_1718_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1739,
+      "id": "sat_val_action_consequence_1739_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1752,
+      "id": "sat_val_action_consequence_1752_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1774,
+      "id": "sat_val_action_consequence_1774_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1805,
+      "id": "sat_val_action_consequence_1805_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1837,
+      "id": "sat_val_action_consequence_1837_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1840,
+      "id": "sat_val_action_consequence_1840_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1842,
+      "id": "sat_val_action_consequence_1842_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 1914,
+      "id": "sat_val_action_consequence_1914_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 1942,
+      "id": "sat_val_action_consequence_1942_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 2054,
+      "id": "sat_val_action_consequence_2054_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 2071,
+      "id": "sat_val_action_consequence_2071_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 2072,
+      "id": "sat_val_action_consequence_2072_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 2203,
+      "id": "sat_val_action_consequence_2203_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 2228,
+      "id": "sat_val_action_consequence_2228_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 2250,
+      "id": "sat_val_action_consequence_2250_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 2252,
+      "id": "sat_val_action_consequence_2252_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 2262,
+      "id": "sat_val_action_consequence_2262_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 2419,
+      "id": "sat_val_action_consequence_2419_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 2442,
+      "id": "sat_val_action_consequence_2442_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 2616,
+      "id": "sat_val_action_consequence_2616_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 2627,
+      "id": "sat_val_action_consequence_2627_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 2687,
+      "id": "sat_val_action_consequence_2687_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 2711,
+      "id": "sat_val_action_consequence_2711_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 2731,
+      "id": "sat_val_action_consequence_2731_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 2751,
+      "id": "sat_val_action_consequence_2751_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 2776,
+      "id": "sat_val_action_consequence_2776_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 2828,
+      "id": "sat_val_action_consequence_2828_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 2889,
+      "id": "sat_val_action_consequence_2889_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 2898,
+      "id": "sat_val_action_consequence_2898_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 2949,
+      "id": "sat_val_action_consequence_2949_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 2973,
+      "id": "sat_val_action_consequence_2973_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 3001,
+      "id": "sat_val_action_consequence_3001_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 3037,
+      "id": "sat_val_action_consequence_3037_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 3093,
+      "id": "sat_val_action_consequence_3093_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 3138,
+      "id": "sat_val_action_consequence_3138_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 3142,
+      "id": "sat_val_action_consequence_3142_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 3167,
+      "id": "sat_val_action_consequence_3167_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 3169,
+      "id": "sat_val_action_consequence_3169_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 3182,
+      "id": "sat_val_action_consequence_3182_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "action_consequence",
+      "hf_row_index": 3208,
+      "id": "sat_val_action_consequence_3208_rev",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "action_consequence",
+      "hf_row_index": 3212,
+      "id": "sat_val_action_consequence_3212_orig",
+      "question_type": "action_consequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 8,
+      "id": "sat_val_ego_movement_8_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 74,
+      "id": "sat_val_ego_movement_74_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 90,
+      "id": "sat_val_ego_movement_90_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 188,
+      "id": "sat_val_ego_movement_188_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 190,
+      "id": "sat_val_ego_movement_190_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 207,
+      "id": "sat_val_ego_movement_207_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 250,
+      "id": "sat_val_ego_movement_250_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 258,
+      "id": "sat_val_ego_movement_258_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 296,
+      "id": "sat_val_ego_movement_296_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 302,
+      "id": "sat_val_ego_movement_302_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 320,
+      "id": "sat_val_ego_movement_320_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 364,
+      "id": "sat_val_ego_movement_364_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 383,
+      "id": "sat_val_ego_movement_383_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 404,
+      "id": "sat_val_ego_movement_404_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 419,
+      "id": "sat_val_ego_movement_419_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 435,
+      "id": "sat_val_ego_movement_435_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 437,
+      "id": "sat_val_ego_movement_437_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 460,
+      "id": "sat_val_ego_movement_460_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 475,
+      "id": "sat_val_ego_movement_475_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 513,
+      "id": "sat_val_ego_movement_513_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 522,
+      "id": "sat_val_ego_movement_522_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 524,
+      "id": "sat_val_ego_movement_524_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 540,
+      "id": "sat_val_ego_movement_540_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 569,
+      "id": "sat_val_ego_movement_569_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 603,
+      "id": "sat_val_ego_movement_603_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 636,
+      "id": "sat_val_ego_movement_636_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 646,
+      "id": "sat_val_ego_movement_646_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 648,
+      "id": "sat_val_ego_movement_648_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 659,
+      "id": "sat_val_ego_movement_659_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 738,
+      "id": "sat_val_ego_movement_738_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 764,
+      "id": "sat_val_ego_movement_764_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 801,
+      "id": "sat_val_ego_movement_801_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 854,
+      "id": "sat_val_ego_movement_854_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 894,
+      "id": "sat_val_ego_movement_894_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 900,
+      "id": "sat_val_ego_movement_900_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 942,
+      "id": "sat_val_ego_movement_942_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 957,
+      "id": "sat_val_ego_movement_957_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 978,
+      "id": "sat_val_ego_movement_978_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 983,
+      "id": "sat_val_ego_movement_983_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 1337,
+      "id": "sat_val_ego_movement_1337_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 1388,
+      "id": "sat_val_ego_movement_1388_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 1429,
+      "id": "sat_val_ego_movement_1429_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 1447,
+      "id": "sat_val_ego_movement_1447_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 1508,
+      "id": "sat_val_ego_movement_1508_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 1547,
+      "id": "sat_val_ego_movement_1547_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 1553,
+      "id": "sat_val_ego_movement_1553_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 1611,
+      "id": "sat_val_ego_movement_1611_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 1684,
+      "id": "sat_val_ego_movement_1684_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 1745,
+      "id": "sat_val_ego_movement_1745_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 1747,
+      "id": "sat_val_ego_movement_1747_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 1768,
+      "id": "sat_val_ego_movement_1768_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 1781,
+      "id": "sat_val_ego_movement_1781_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 1888,
+      "id": "sat_val_ego_movement_1888_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 1912,
+      "id": "sat_val_ego_movement_1912_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 1939,
+      "id": "sat_val_ego_movement_1939_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 1955,
+      "id": "sat_val_ego_movement_1955_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 1964,
+      "id": "sat_val_ego_movement_1964_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 1984,
+      "id": "sat_val_ego_movement_1984_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 1986,
+      "id": "sat_val_ego_movement_1986_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 2020,
+      "id": "sat_val_ego_movement_2020_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2024,
+      "id": "sat_val_ego_movement_2024_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2048,
+      "id": "sat_val_ego_movement_2048_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2137,
+      "id": "sat_val_ego_movement_2137_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 2189,
+      "id": "sat_val_ego_movement_2189_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2226,
+      "id": "sat_val_ego_movement_2226_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2236,
+      "id": "sat_val_ego_movement_2236_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 2276,
+      "id": "sat_val_ego_movement_2276_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 2306,
+      "id": "sat_val_ego_movement_2306_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2367,
+      "id": "sat_val_ego_movement_2367_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 2393,
+      "id": "sat_val_ego_movement_2393_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 2395,
+      "id": "sat_val_ego_movement_2395_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2432,
+      "id": "sat_val_ego_movement_2432_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2468,
+      "id": "sat_val_ego_movement_2468_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2560,
+      "id": "sat_val_ego_movement_2560_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 2566,
+      "id": "sat_val_ego_movement_2566_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2582,
+      "id": "sat_val_ego_movement_2582_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2614,
+      "id": "sat_val_ego_movement_2614_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 2635,
+      "id": "sat_val_ego_movement_2635_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 2642,
+      "id": "sat_val_ego_movement_2642_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2674,
+      "id": "sat_val_ego_movement_2674_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 2724,
+      "id": "sat_val_ego_movement_2724_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 2743,
+      "id": "sat_val_ego_movement_2743_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 2765,
+      "id": "sat_val_ego_movement_2765_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2817,
+      "id": "sat_val_ego_movement_2817_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2844,
+      "id": "sat_val_ego_movement_2844_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2957,
+      "id": "sat_val_ego_movement_2957_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 2959,
+      "id": "sat_val_ego_movement_2959_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2964,
+      "id": "sat_val_ego_movement_2964_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 2970,
+      "id": "sat_val_ego_movement_2970_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 2995,
+      "id": "sat_val_ego_movement_2995_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 3039,
+      "id": "sat_val_ego_movement_3039_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 3050,
+      "id": "sat_val_ego_movement_3050_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 3067,
+      "id": "sat_val_ego_movement_3067_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 3071,
+      "id": "sat_val_ego_movement_3071_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 3111,
+      "id": "sat_val_ego_movement_3111_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 3121,
+      "id": "sat_val_ego_movement_3121_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 3134,
+      "id": "sat_val_ego_movement_3134_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 3158,
+      "id": "sat_val_ego_movement_3158_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "orig",
+      "category": "ego_movement",
+      "hf_row_index": 3160,
+      "id": "sat_val_ego_movement_3160_orig",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "ego_movement",
+      "hf_row_index": 3188,
+      "id": "sat_val_ego_movement_3188_rev",
+      "question_type": "action_sequence"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 16,
+      "id": "sat_val_obj_movement_16_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 18,
+      "id": "sat_val_obj_movement_18_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 33,
+      "id": "sat_val_obj_movement_33_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 64,
+      "id": "sat_val_obj_movement_64_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 141,
+      "id": "sat_val_obj_movement_141_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 165,
+      "id": "sat_val_obj_movement_165_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 187,
+      "id": "sat_val_obj_movement_187_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 213,
+      "id": "sat_val_obj_movement_213_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 243,
+      "id": "sat_val_obj_movement_243_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 249,
+      "id": "sat_val_obj_movement_249_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 297,
+      "id": "sat_val_obj_movement_297_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 301,
+      "id": "sat_val_obj_movement_301_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 314,
+      "id": "sat_val_obj_movement_314_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 330,
+      "id": "sat_val_obj_movement_330_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 353,
+      "id": "sat_val_obj_movement_353_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 369,
+      "id": "sat_val_obj_movement_369_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 371,
+      "id": "sat_val_obj_movement_371_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 459,
+      "id": "sat_val_obj_movement_459_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 474,
+      "id": "sat_val_obj_movement_474_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 500,
+      "id": "sat_val_obj_movement_500_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 534,
+      "id": "sat_val_obj_movement_534_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 545,
+      "id": "sat_val_obj_movement_545_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 558,
+      "id": "sat_val_obj_movement_558_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 584,
+      "id": "sat_val_obj_movement_584_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 622,
+      "id": "sat_val_obj_movement_622_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 671,
+      "id": "sat_val_obj_movement_671_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 732,
+      "id": "sat_val_obj_movement_732_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 784,
+      "id": "sat_val_obj_movement_784_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 809,
+      "id": "sat_val_obj_movement_809_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 820,
+      "id": "sat_val_obj_movement_820_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 833,
+      "id": "sat_val_obj_movement_833_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 941,
+      "id": "sat_val_obj_movement_941_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 945,
+      "id": "sat_val_obj_movement_945_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 947,
+      "id": "sat_val_obj_movement_947_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 999,
+      "id": "sat_val_obj_movement_999_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1006,
+      "id": "sat_val_obj_movement_1006_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1010,
+      "id": "sat_val_obj_movement_1010_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 1047,
+      "id": "sat_val_obj_movement_1047_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1160,
+      "id": "sat_val_obj_movement_1160_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1162,
+      "id": "sat_val_obj_movement_1162_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1173,
+      "id": "sat_val_obj_movement_1173_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 1220,
+      "id": "sat_val_obj_movement_1220_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1284,
+      "id": "sat_val_obj_movement_1284_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 1331,
+      "id": "sat_val_obj_movement_1331_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 1351,
+      "id": "sat_val_obj_movement_1351_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1401,
+      "id": "sat_val_obj_movement_1401_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1428,
+      "id": "sat_val_obj_movement_1428_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1441,
+      "id": "sat_val_obj_movement_1441_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 1458,
+      "id": "sat_val_obj_movement_1458_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 1482,
+      "id": "sat_val_obj_movement_1482_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 1486,
+      "id": "sat_val_obj_movement_1486_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1498,
+      "id": "sat_val_obj_movement_1498_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 1519,
+      "id": "sat_val_obj_movement_1519_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1533,
+      "id": "sat_val_obj_movement_1533_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 1585,
+      "id": "sat_val_obj_movement_1585_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1653,
+      "id": "sat_val_obj_movement_1653_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1720,
+      "id": "sat_val_obj_movement_1720_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 1732,
+      "id": "sat_val_obj_movement_1732_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 1769,
+      "id": "sat_val_obj_movement_1769_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 1780,
+      "id": "sat_val_obj_movement_1780_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1794,
+      "id": "sat_val_obj_movement_1794_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1807,
+      "id": "sat_val_obj_movement_1807_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 1882,
+      "id": "sat_val_obj_movement_1882_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 1887,
+      "id": "sat_val_obj_movement_1887_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1899,
+      "id": "sat_val_obj_movement_1899_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 1954,
+      "id": "sat_val_obj_movement_1954_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 2002,
+      "id": "sat_val_obj_movement_2002_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 2004,
+      "id": "sat_val_obj_movement_2004_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 2021,
+      "id": "sat_val_obj_movement_2021_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 2082,
+      "id": "sat_val_obj_movement_2082_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 2105,
+      "id": "sat_val_obj_movement_2105_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 2230,
+      "id": "sat_val_obj_movement_2230_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 2237,
+      "id": "sat_val_obj_movement_2237_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 2242,
+      "id": "sat_val_obj_movement_2242_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 2366,
+      "id": "sat_val_obj_movement_2366_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 2380,
+      "id": "sat_val_obj_movement_2380_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 2460,
+      "id": "sat_val_obj_movement_2460_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 2469,
+      "id": "sat_val_obj_movement_2469_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 2476,
+      "id": "sat_val_obj_movement_2476_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 2481,
+      "id": "sat_val_obj_movement_2481_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 2510,
+      "id": "sat_val_obj_movement_2510_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 2515,
+      "id": "sat_val_obj_movement_2515_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 2632,
+      "id": "sat_val_obj_movement_2632_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 2641,
+      "id": "sat_val_obj_movement_2641_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 2669,
+      "id": "sat_val_obj_movement_2669_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 2680,
+      "id": "sat_val_obj_movement_2680_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 2790,
+      "id": "sat_val_obj_movement_2790_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 2795,
+      "id": "sat_val_obj_movement_2795_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 2802,
+      "id": "sat_val_obj_movement_2802_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 2861,
+      "id": "sat_val_obj_movement_2861_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 2934,
+      "id": "sat_val_obj_movement_2934_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 2996,
+      "id": "sat_val_obj_movement_2996_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 3016,
+      "id": "sat_val_obj_movement_3016_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 3038,
+      "id": "sat_val_obj_movement_3038_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 3101,
+      "id": "sat_val_obj_movement_3101_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 3127,
+      "id": "sat_val_obj_movement_3127_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 3151,
+      "id": "sat_val_obj_movement_3151_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 3171,
+      "id": "sat_val_obj_movement_3171_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "obj_movement",
+      "hf_row_index": 3176,
+      "id": "sat_val_obj_movement_3176_orig",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "rev",
+      "category": "obj_movement",
+      "hf_row_index": 3194,
+      "id": "sat_val_obj_movement_3194_rev",
+      "question_type": "obj_movement"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 25,
+      "id": "sat_val_goal_aim_25_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 58,
+      "id": "sat_val_goal_aim_58_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 61,
+      "id": "sat_val_goal_aim_61_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 78,
+      "id": "sat_val_goal_aim_78_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 91,
+      "id": "sat_val_goal_aim_91_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 115,
+      "id": "sat_val_goal_aim_115_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 118,
+      "id": "sat_val_goal_aim_118_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 160,
+      "id": "sat_val_goal_aim_160_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 175,
+      "id": "sat_val_goal_aim_175_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 198,
+      "id": "sat_val_goal_aim_198_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 260,
+      "id": "sat_val_goal_aim_260_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 270,
+      "id": "sat_val_goal_aim_270_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 316,
+      "id": "sat_val_goal_aim_316_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 327,
+      "id": "sat_val_goal_aim_327_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 342,
+      "id": "sat_val_goal_aim_342_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 374,
+      "id": "sat_val_goal_aim_374_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 409,
+      "id": "sat_val_goal_aim_409_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 415,
+      "id": "sat_val_goal_aim_415_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 463,
+      "id": "sat_val_goal_aim_463_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 484,
+      "id": "sat_val_goal_aim_484_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 495,
+      "id": "sat_val_goal_aim_495_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 528,
+      "id": "sat_val_goal_aim_528_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 581,
+      "id": "sat_val_goal_aim_581_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 629,
+      "id": "sat_val_goal_aim_629_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 639,
+      "id": "sat_val_goal_aim_639_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 652,
+      "id": "sat_val_goal_aim_652_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 668,
+      "id": "sat_val_goal_aim_668_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 725,
+      "id": "sat_val_goal_aim_725_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 749,
+      "id": "sat_val_goal_aim_749_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 786,
+      "id": "sat_val_goal_aim_786_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 839,
+      "id": "sat_val_goal_aim_839_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 847,
+      "id": "sat_val_goal_aim_847_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 904,
+      "id": "sat_val_goal_aim_904_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 933,
+      "id": "sat_val_goal_aim_933_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 996,
+      "id": "sat_val_goal_aim_996_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1107,
+      "id": "sat_val_goal_aim_1107_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1150,
+      "id": "sat_val_goal_aim_1150_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1164,
+      "id": "sat_val_goal_aim_1164_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1317,
+      "id": "sat_val_goal_aim_1317_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1360,
+      "id": "sat_val_goal_aim_1360_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1373,
+      "id": "sat_val_goal_aim_1373_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1379,
+      "id": "sat_val_goal_aim_1379_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1393,
+      "id": "sat_val_goal_aim_1393_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1410,
+      "id": "sat_val_goal_aim_1410_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1419,
+      "id": "sat_val_goal_aim_1419_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1476,
+      "id": "sat_val_goal_aim_1476_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1525,
+      "id": "sat_val_goal_aim_1525_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1530,
+      "id": "sat_val_goal_aim_1530_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1554,
+      "id": "sat_val_goal_aim_1554_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1575,
+      "id": "sat_val_goal_aim_1575_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1604,
+      "id": "sat_val_goal_aim_1604_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1627,
+      "id": "sat_val_goal_aim_1627_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1638,
+      "id": "sat_val_goal_aim_1638_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1650,
+      "id": "sat_val_goal_aim_1650_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1691,
+      "id": "sat_val_goal_aim_1691_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1704,
+      "id": "sat_val_goal_aim_1704_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1717,
+      "id": "sat_val_goal_aim_1717_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1724,
+      "id": "sat_val_goal_aim_1724_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1738,
+      "id": "sat_val_goal_aim_1738_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1741,
+      "id": "sat_val_goal_aim_1741_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1755,
+      "id": "sat_val_goal_aim_1755_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1798,
+      "id": "sat_val_goal_aim_1798_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1801,
+      "id": "sat_val_goal_aim_1801_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1811,
+      "id": "sat_val_goal_aim_1811_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1838,
+      "id": "sat_val_goal_aim_1838_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1905,
+      "id": "sat_val_goal_aim_1905_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 1931,
+      "id": "sat_val_goal_aim_1931_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 1956,
+      "id": "sat_val_goal_aim_1956_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 2053,
+      "id": "sat_val_goal_aim_2053_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 2099,
+      "id": "sat_val_goal_aim_2099_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 2118,
+      "id": "sat_val_goal_aim_2118_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 2121,
+      "id": "sat_val_goal_aim_2121_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 2133,
+      "id": "sat_val_goal_aim_2133_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 2211,
+      "id": "sat_val_goal_aim_2211_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 2251,
+      "id": "sat_val_goal_aim_2251_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 2269,
+      "id": "sat_val_goal_aim_2269_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 2280,
+      "id": "sat_val_goal_aim_2280_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 2294,
+      "id": "sat_val_goal_aim_2294_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 2315,
+      "id": "sat_val_goal_aim_2315_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 2327,
+      "id": "sat_val_goal_aim_2327_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 2347,
+      "id": "sat_val_goal_aim_2347_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 2401,
+      "id": "sat_val_goal_aim_2401_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 2502,
+      "id": "sat_val_goal_aim_2502_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 2507,
+      "id": "sat_val_goal_aim_2507_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 2643,
+      "id": "sat_val_goal_aim_2643_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 2689,
+      "id": "sat_val_goal_aim_2689_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 2692,
+      "id": "sat_val_goal_aim_2692_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 2698,
+      "id": "sat_val_goal_aim_2698_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 2704,
+      "id": "sat_val_goal_aim_2704_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 2729,
+      "id": "sat_val_goal_aim_2729_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 2761,
+      "id": "sat_val_goal_aim_2761_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 2850,
+      "id": "sat_val_goal_aim_2850_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 2931,
+      "id": "sat_val_goal_aim_2931_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 2947,
+      "id": "sat_val_goal_aim_2947_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 2978,
+      "id": "sat_val_goal_aim_2978_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 3080,
+      "id": "sat_val_goal_aim_3080_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 3091,
+      "id": "sat_val_goal_aim_3091_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 3124,
+      "id": "sat_val_goal_aim_3124_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "rev",
+      "category": "goal_aim",
+      "hf_row_index": 3173,
+      "id": "sat_val_goal_aim_3173_rev",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "goal_aim",
+      "hf_row_index": 3219,
+      "id": "sat_val_goal_aim_3219_orig",
+      "question_type": "goal_aim"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3223,
+      "id": "sat_val_perspective_3223_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3245,
+      "id": "sat_val_perspective_3245_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3253,
+      "id": "sat_val_perspective_3253_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3254,
+      "id": "sat_val_perspective_3254_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3257,
+      "id": "sat_val_perspective_3257_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3262,
+      "id": "sat_val_perspective_3262_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3277,
+      "id": "sat_val_perspective_3277_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3288,
+      "id": "sat_val_perspective_3288_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3289,
+      "id": "sat_val_perspective_3289_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3292,
+      "id": "sat_val_perspective_3292_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3298,
+      "id": "sat_val_perspective_3298_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3300,
+      "id": "sat_val_perspective_3300_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3317,
+      "id": "sat_val_perspective_3317_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3325,
+      "id": "sat_val_perspective_3325_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3331,
+      "id": "sat_val_perspective_3331_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3334,
+      "id": "sat_val_perspective_3334_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3339,
+      "id": "sat_val_perspective_3339_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3340,
+      "id": "sat_val_perspective_3340_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3360,
+      "id": "sat_val_perspective_3360_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3377,
+      "id": "sat_val_perspective_3377_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3378,
+      "id": "sat_val_perspective_3378_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3381,
+      "id": "sat_val_perspective_3381_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3397,
+      "id": "sat_val_perspective_3397_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3400,
+      "id": "sat_val_perspective_3400_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3409,
+      "id": "sat_val_perspective_3409_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3410,
+      "id": "sat_val_perspective_3410_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3411,
+      "id": "sat_val_perspective_3411_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3416,
+      "id": "sat_val_perspective_3416_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3424,
+      "id": "sat_val_perspective_3424_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3430,
+      "id": "sat_val_perspective_3430_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3453,
+      "id": "sat_val_perspective_3453_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3456,
+      "id": "sat_val_perspective_3456_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3462,
+      "id": "sat_val_perspective_3462_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3476,
+      "id": "sat_val_perspective_3476_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3503,
+      "id": "sat_val_perspective_3503_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3512,
+      "id": "sat_val_perspective_3512_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3524,
+      "id": "sat_val_perspective_3524_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3530,
+      "id": "sat_val_perspective_3530_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3543,
+      "id": "sat_val_perspective_3543_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3549,
+      "id": "sat_val_perspective_3549_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3559,
+      "id": "sat_val_perspective_3559_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3565,
+      "id": "sat_val_perspective_3565_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3566,
+      "id": "sat_val_perspective_3566_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3567,
+      "id": "sat_val_perspective_3567_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3585,
+      "id": "sat_val_perspective_3585_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3587,
+      "id": "sat_val_perspective_3587_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3591,
+      "id": "sat_val_perspective_3591_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3596,
+      "id": "sat_val_perspective_3596_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3599,
+      "id": "sat_val_perspective_3599_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3615,
+      "id": "sat_val_perspective_3615_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3625,
+      "id": "sat_val_perspective_3625_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3629,
+      "id": "sat_val_perspective_3629_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3631,
+      "id": "sat_val_perspective_3631_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3635,
+      "id": "sat_val_perspective_3635_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3637,
+      "id": "sat_val_perspective_3637_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3665,
+      "id": "sat_val_perspective_3665_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3676,
+      "id": "sat_val_perspective_3676_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3692,
+      "id": "sat_val_perspective_3692_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3693,
+      "id": "sat_val_perspective_3693_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3698,
+      "id": "sat_val_perspective_3698_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3704,
+      "id": "sat_val_perspective_3704_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3712,
+      "id": "sat_val_perspective_3712_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3740,
+      "id": "sat_val_perspective_3740_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3750,
+      "id": "sat_val_perspective_3750_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3751,
+      "id": "sat_val_perspective_3751_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3762,
+      "id": "sat_val_perspective_3762_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3764,
+      "id": "sat_val_perspective_3764_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3772,
+      "id": "sat_val_perspective_3772_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3777,
+      "id": "sat_val_perspective_3777_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3779,
+      "id": "sat_val_perspective_3779_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3783,
+      "id": "sat_val_perspective_3783_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3795,
+      "id": "sat_val_perspective_3795_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3804,
+      "id": "sat_val_perspective_3804_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3807,
+      "id": "sat_val_perspective_3807_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3810,
+      "id": "sat_val_perspective_3810_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3818,
+      "id": "sat_val_perspective_3818_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3819,
+      "id": "sat_val_perspective_3819_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3822,
+      "id": "sat_val_perspective_3822_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3824,
+      "id": "sat_val_perspective_3824_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3831,
+      "id": "sat_val_perspective_3831_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3845,
+      "id": "sat_val_perspective_3845_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3846,
+      "id": "sat_val_perspective_3846_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3856,
+      "id": "sat_val_perspective_3856_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3869,
+      "id": "sat_val_perspective_3869_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3871,
+      "id": "sat_val_perspective_3871_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3874,
+      "id": "sat_val_perspective_3874_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3887,
+      "id": "sat_val_perspective_3887_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3898,
+      "id": "sat_val_perspective_3898_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3899,
+      "id": "sat_val_perspective_3899_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3911,
+      "id": "sat_val_perspective_3911_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3914,
+      "id": "sat_val_perspective_3914_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3929,
+      "id": "sat_val_perspective_3929_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3935,
+      "id": "sat_val_perspective_3935_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3944,
+      "id": "sat_val_perspective_3944_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3952,
+      "id": "sat_val_perspective_3952_orig",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3955,
+      "id": "sat_val_perspective_3955_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3974,
+      "id": "sat_val_perspective_3974_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3987,
+      "id": "sat_val_perspective_3987_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "rev",
+      "category": "perspective",
+      "hf_row_index": 3988,
+      "id": "sat_val_perspective_3988_rev",
+      "question_type": "perspective"
+    },
+    {
+      "answer_order": "orig",
+      "category": "perspective",
+      "hf_row_index": 3991,
+      "id": "sat_val_perspective_3991_orig",
+      "question_type": "perspective"
+    }
+  ],
+  "schema_version": 1,
+  "seed": 42,
+  "selection_algorithm": "spatial-harness-sat-synth-5x100",
+  "selection_origin": "regenerated_historical_algorithm",
+  "source_category_counts": {
+    "action_consequence": 1336,
+    "ego_movement": 647,
+    "goal_aim": 592,
+    "obj_movement": 647,
+    "perspective": 779
+  },
+  "source_filename": "SAT_val.parquet",
+  "source_question_type_counts": {
+    "action_consequence": 1336,
+    "action_sequence": 647,
+    "goal_aim": 592,
+    "obj_movement": 647,
+    "perspective": 779
+  },
+  "source_rows": 4001,
+  "source_sha256": "3e606d36368a54106cd02314660adadf40d2587a914ce565798141e0357483e1",
+  "split": "val"
+}

@@ -1,0 +1,32 @@
+# Quantitative length answers: the judge only extracts the committed quantity;
+# the check converts it to metres and accepts it within 25% of the ground truth.
+# The ground truth is not shown to the judge.
+output:
+  value: number
+  unit: string
+target:
+  value_m: number
+check:
+  name: relative_length_tolerance
+  field: value_m
+  tolerance: 0.25
+max_tokens: 100
+prompt: |
+  You are a strict answer extractor. Read the model's FINAL ANSWER TEXT for a quantitative spatial question and extract the single length it commits to.
+
+  ## Question
+  {question}
+
+  ## Model's Final Answer
+  {final_answer_text}
+
+  ## Instructions
+  1. Extract ONLY what the final answer text explicitly states. Do NOT solve the question, estimate, or use the question to fill in a missing value.
+  2. Return the committed number and its unit exactly as stated (for example m, cm, mm, km, ft, in). Do not convert units. If the answer states a number without a unit, return null for unit.
+  3. If the final answer states no length, several different lengths, only a range, a negated length (for example "not 2 m"), or is otherwise ambiguous, return null for both value and unit.
+
+  ## Output format (STRICT)
+  Respond with ONLY a single JSON object on one line, with no extra text:
+  {{"value": NUMBER, "unit": "UNIT"}}
+  or
+  {{"value": null, "unit": null}}

@@ -1,4 +1,209 @@
-# Spatial-Harness
-[NeurIPS 2026] "Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines"
+<h1 align="center">
+  <img src="assets/logo.svg" alt="Spatial Harness logo" height="36" align="absmiddle">
+  Spatial Harness
+</h1>
 
-Our paper and code will be released within a month.
+<p align="center"><strong>Grounding spatial reasoning in executable world states with physics engines.</strong></p>
+
+<p align="center">
+  <a href="https://aboriginer.github.io/">Chentao Cao</a><sup>1</sup>&emsp;
+  <a href="https://andrewzhou924.github.io/">Zhanke Zhou</a><sup>1</sup>&emsp;
+  Sangni Duan<sup>1</sup>&emsp;
+  <a href="https://bhanml.github.io/">Bo Han</a><sup>1</sup>&emsp;
+  <a href="https://hangli-hl.github.io/">Hang Li</a><sup>2</sup>
+</p>
+
+<p align="center">
+  <sup>1</sup>TMLR Group, Department of Computer Science, Hong Kong Baptist University&emsp;<sup>2</sup>ByteDance Seed
+</p>
+
+<p align="center">
+  <a href="https://spatial-harness.github.io/">Website</a> ·
+  <a href="https://arxiv.org/abs/2611.11344">Paper</a> ·
+  <a href="#results">Results</a> ·
+  <a href="#install">Installation</a> ·
+  <a href="#quick-start">Quick Start</a> ·
+  <a href="#documentation">Documentation</a> ·
+  <a href="#citation">Citation</a>
+</p>
+
+**Spatial Harness** lets a vision-language model (VLM) execute spatial reasoning
+instead of imagining it. The scene is written as an explicit world state and
+instantiated in a physics engine, so a turn or a move is computed from the geometry,
+and the model answers from measurements and rendered views that it can check its
+judgment against. The assumed layout and the result of every operation stay available
+for inspection, and the same harness works with open- and closed-weight VLMs. On
+MindCube it improves Qwen3.5-27B from 52.70% to 71.14%, 7.52 points above pySpatial;
+given the annotated scene, it reaches 98.25%, against 71.81% when the model reasons
+over the same scene internally.
+
+<p align="center">
+  <img src="assets/motivation.png" width="95%" alt="Top: a VLM represents the scene implicitly and imagines the requested turn. Bottom: Spatial Harness writes an explicit world state and executes the turn in a physics engine.">
+</p>
+
+## Results
+
+<p align="center">
+  <img src="assets/mindcube_results.png" width="95%" alt="MindCube accuracy of seven VLMs for Base and Spatial Harness, without and with the GT map.">
+</p>
+
+MindCube accuracy across seven VLMs. Gray bars are direct reasoning (Base) and blue
+bars are Spatial Harness. Solid bars use the images and question only; hatched bars
+give both methods the same ground-truth (GT) layout, where Spatial Harness outperforms
+Base on every model. With Qwen3.5-27B, Spatial Harness also improves SAT from 81.80%
+to 83.20%, MMSI-Bench from 33.40% to 39.50% and SpatialRGPT-Bench from 48.20% to
+83.31%.
+
+## Install
+
+The experiments, the model server and the vision services each have their own
+environment.
+
+```bash
+# Experiments
+conda create -n spatial-harness python==3.12 -y
+conda activate spatial-harness
+
+git clone https://github.com/tmlr-group/Spatial-Harness.git
+cd Spatial-Harness
+pip install -r spatial_harness/requirements.txt
+```
+
+```bash
+# Model server
+conda create -n vllm python==3.12 -y
+conda activate vllm
+pip install vllm==0.31.0
+```
+
+```bash
+# Vision services
+conda create -n spatial-harness-vision python==3.11 -y
+conda activate spatial-harness-vision
+pip install torch==2.9.0 torchvision==0.24.0 --index-url https://download.pytorch.org/whl/cu128
+pip install "git+https://github.com/microsoft/MoGe.git@74fbce054ebed49800de42d0ad0e83495065719a"
+pip install -r spatial_harness/vision_servers/requirements.txt
+
+git clone --recursive https://github.com/ffrivera0/reloc3r ../reloc3r
+git -C ../reloc3r checkout 761fac648e9c21fd7dcda01ab2ccd4fc20058102 && git -C ../reloc3r submodule update
+git clone https://github.com/SpatialVision/Orient-Anything-V2 ../Orient-Anything-V2
+git -C ../Orient-Anything-V2 checkout 73b11c9dc83e84daeb563d0c766831f2c66b0a18
+```
+
+The [setup notes](spatial_harness/docs/setup.md) cover CUDA 12 drivers, GPU memory and
+the model revisions the paper used.
+
+## Quick Start
+
+**1. Start the services.** The policy, the Perceiver's VLM and the LLM judge are all
+`Qwen/Qwen3.5-27B-FP8`, served at `http://127.0.0.1:8000/v1`. The five vision services
+listen on ports 19200–19204; only the full pipeline needs them.
+
+```bash
+# in the vllm environment
+vllm serve Qwen/Qwen3.5-27B-FP8 --port 8000 --max-model-len 32768 \
+    --limit-mm-per-prompt '{"image": 12, "video": 0}'
+
+# in the spatial-harness-vision environment; add `stop` to stop them
+PYTHON=$(which python) GPU_BIG=1 GPU_SMALL=0 \
+RELOC3R_REPO=$PWD/../reloc3r SPATIAL_HARNESS_ORIENT_SOURCE=$PWD/../Orient-Anything-V2 \
+bash spatial_harness/vision_servers/serve_lean.sh
+```
+
+**2. Prepare the datasets.** Download the benchmark sources and convert them; the
+prepared files land in `data/prepared/`.
+
+```bash
+hf download MLL-Lab/MindCube data.zip --repo-type dataset --revision 9c941b46a6bd65b6914669ef7a579948fc9c8467 --local-dir data/raw/mindcube
+(cd data/raw/mindcube && unzip -q data.zip)
+git clone https://github.com/mll-lab-nu/MindCube data/raw/MindCube-official
+git -C data/raw/MindCube-official checkout b8b7062adf6d3e49d588a7d014a0a787553d09ec
+hf download RunsenXu/MMSI-Bench MMSI_Bench.parquet --repo-type dataset --revision ec7c92bfaf7728fcca1d61e3e224e190af309436 --local-dir data/raw/mmsi
+hf download array/SAT SAT_val.parquet --repo-type dataset --revision bda5dde942d7f7b41bff7935f086ed9a9e348ae3 --local-dir data/raw/sat
+hf download a8cheng/SpatialRGPT-Bench --repo-type dataset --revision 01b38d2c7aa805223518c061f2a7602ad8f491ef \
+    --include "SpatialRGPT-Bench_v1.json" --include "images/*" --local-dir data/raw/spatialrgpt
+
+MINDCUBE_OFFICIAL_DIR=$PWD/data/raw/MindCube-official \
+MINDCUBE_RAW=$PWD/data/raw/mindcube/data/raw/MindCube_tinybench.jsonl \
+MINDCUBE_IMAGE_ROOT=$PWD/data/raw/mindcube/data \
+MMSI_PARQUET=$PWD/data/raw/mmsi/MMSI_Bench.parquet \
+SAT_VAL_PARQUET=$PWD/data/raw/sat/SAT_val.parquet \
+SPATIALRGPT_ROOT=$PWD/data/raw/spatialrgpt \
+bash spatial_harness/examples/prepare_datasets.sh
+```
+
+**3. Run.** Each script runs one method on one dataset configuration and scores every
+answer with the LLM judge.
+
+```bash
+# Base: the VLM alone, from the images and question
+bash spatial_harness/examples/run_baseline.sh --config spatial_harness/examples/configs/mindcube.yaml --output results/base-mindcube
+
+# Spatial Harness: the Perceiver builds the world state, then the Reasoner answers
+bash spatial_harness/examples/run_spatial_reasoning.sh --config spatial_harness/examples/configs/mindcube.yaml --output results/full-mindcube
+
+# With the GT map: Base reads it in the prompt, Spatial Harness runs the Reasoner on it
+bash spatial_harness/examples/run_baseline.sh --config spatial_harness/examples/configs/mindcube_gt_map.yaml --condition aug_cgmap_in --output results/base-mindcube-gtmap
+bash spatial_harness/examples/run_reasoner.sh --config spatial_harness/examples/configs/mindcube_gt_map.yaml --output results/reasoner-mindcube-gtmap
+```
+
+For the other benchmarks, replace the configuration with `sat_synth.yaml`, `mmsi.yaml`
+or `spatialrgpt.yaml`. A run writes `<output>/summary.json` (overall and per-category
+accuracy) and `<output>/results.jsonl`. `--workers N` runs N cases in parallel,
+`--model` and `--base-url` point a run at another OpenAI-compatible endpoint, and
+`--help` lists all flags. The judge defaults to the policy model and endpoint; the paper
+judged every model with Qwen3.5-27B, so pass `--judge-model` and `--judge-base-url` when
+you evaluate another model.
+
+## Repository layout
+
+```text
+.
+├── alphaapollo/             AlphaApollo framework, with the Spatial Harness environment added:
+│   ├── core/environments/prompts/             Reasoner prompts and LLM judges
+│   ├── core/environments/spatial_reasoning/   Perceiver, Reasoner environment, scoring, world state
+│   ├── core/generation/multimodal_agent.py    OpenAI-compatible multimodal client
+│   ├── core/tools/                            MuJoCo engine interface and spatial tools
+│   └── data_preprocess/prepare_*.py           MindCube, MMSI, SAT and SpatialRGPT preparation
+├── assets/                  Figures
+├── docs/                    AlphaApollo's own documentation
+├── examples/                AlphaApollo's own examples
+└── spatial_harness/         Spatial Harness experiments
+    ├── common/              Shared entry, configuration, per-case worker, evaluation
+    ├── docs/                Setup notes
+    ├── examples/            Data preparation, the three entry scripts, dataset configurations
+    ├── pipeline/            Stages: baseline, perception, routing, Reasoner
+    └── vision_servers/      The five vision tool services
+```
+
+## Documentation
+
+- [Setup notes](spatial_harness/docs/setup.md): CUDA 12 drivers, GPU memory, model revisions, run settings
+- [Entry layout](spatial_harness/README.md): the three entries and where their code lives
+
+## Citation
+
+If you use Spatial Harness in your research, please cite:
+
+```bibtex
+@inproceedings{cao2026spatialharness,
+    title={Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines},
+    author={Chentao Cao and Zhanke Zhou and Sangni Duan and Bo Han and Hang Li},
+    booktitle={NeurIPS},
+    year={2026},
+}
+```
+
+## Acknowledgement
+
+Spatial Harness is built on top of [AlphaApollo](https://github.com/tmlr-group/AlphaApollo)
+and uses [MuJoCo](https://github.com/google-deepmind/mujoco),
+[LocateAnything](https://huggingface.co/nvidia/LocateAnything-3B),
+[MoGe](https://github.com/microsoft/MoGe),
+[Orient Anything V2](https://github.com/SpatialVision/Orient-Anything-V2) and
+[Reloc3r](https://github.com/ffrivera0/reloc3r). We thank the contributors of these
+projects.
+
+## License
+
+Spatial Harness is released under the [Apache 2.0 license](LICENSE).

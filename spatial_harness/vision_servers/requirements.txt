@@ -1,0 +1,17 @@
+# The vision-service environment: one Python 3.11 environment for all five services.
+# Install after torch and MoGe (see README.md): MoGe pulls numpy 2 and huggingface_hub 2.x,
+# which these pins replace with the versions the paper's runs used.
+accelerate==1.15.0
+decord==0.6.0
+einops==0.8.2
+fastmcp==3.4.2
+huggingface_hub==0.36.0
+lmdb==2.2.1
+numpy==1.26.4
+omegaconf==2.4.0
+opencv-python-headless==4.11.0.86
+peft==0.19.1
+pillow==12.3.0
+roma==1.8.0
+scipy==1.17.1
+transformers==4.57.6

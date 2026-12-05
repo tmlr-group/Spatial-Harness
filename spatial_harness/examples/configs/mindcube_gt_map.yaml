@@ -1,0 +1,15 @@
+# MindCube tinybench (1,050 items) with the GT cognitive map (aug_cgmap_in).
+# For run_reasoner and run_baseline --condition aug_cgmap_in, e.g.
+#   bash spatial_harness/examples/run_reasoner.sh \
+#     --config spatial_harness/examples/configs/mindcube_gt_map.yaml --output results/reasoner-mindcube-gtmap
+# Keys are the entry flags without the dashes (base_url = --base-url); a flag on the command
+# line overrides its key, and --output is always given there. Relative paths resolve from the
+# current directory (the repository root). The run freezes the result in <output>/config.json.
+data: data/prepared/mindcube/MindCube_tinybench_aug_cgmap_in.jsonl
+model: Qwen/Qwen3.5-27B-FP8
+base_url: http://127.0.0.1:8000/v1
+extra_body: {chat_template_kwargs: {enable_thinking: false}}
+workers: 1
+# api_key_env: OPENAI_API_KEY     # environment variable holding the API key (default: none)
+# judge_model / judge_base_url / judge_api_key_env / judge_extra_body: the LLM judge
+#                                   (default: the policy model and endpoint above)

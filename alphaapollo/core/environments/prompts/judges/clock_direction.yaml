@@ -1,0 +1,32 @@
+# Clock-direction answers: the judge only extracts the committed clock hour;
+# the check accepts it within one hour of the ground truth on the 12-hour clock.
+# The ground truth is not shown to the judge.
+output:
+  clock_hour: {type: integer, min: 1, max: 12}  # outside 1-12 is a malformed judge reply
+target:
+  clock_hour: integer
+check:
+  name: circular_tolerance
+  field: clock_hour
+  period: 12
+  tolerance: 1
+max_tokens: 100
+prompt: |
+  You are a strict answer extractor. Read the model's FINAL ANSWER TEXT for a direction question and extract the single clock direction it commits to.
+
+  ## Question
+  {question}
+
+  ## Model's Final Answer
+  {final_answer_text}
+
+  ## Instructions
+  1. Extract ONLY what the final answer text explicitly states. Do NOT solve the question or use the question to fill in a missing direction.
+  2. Return the committed direction as a clock hour, an integer from 1 to 12 (for example "3 o'clock" is 3).
+  3. If the final answer states no clock direction, several different directions, a negated direction (for example "not 3 o'clock"), or is otherwise ambiguous, return null.
+
+  ## Output format (STRICT)
+  Respond with ONLY a single JSON object on one line, with no extra text:
+  {{"clock_hour": INTEGER}}
+  or
+  {{"clock_hour": null}}

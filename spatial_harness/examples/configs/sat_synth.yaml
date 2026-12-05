@@ -1,0 +1,15 @@
+# SAT-Synth (the canonical 500-item selection, seed 42). For run_baseline and
+# run_spatial_reasoning, e.g.
+#   bash spatial_harness/examples/run_spatial_reasoning.sh \
+#     --config spatial_harness/examples/configs/sat_synth.yaml --output results/full-sat-synth
+# Keys are the entry flags without the dashes (base_url = --base-url); a flag on the command
+# line overrides its key, and --output is always given there. Relative paths resolve from the
+# current directory (the repository root). The run freezes the result in <output>/config.json.
+data: data/prepared/sat_synth/sat_synth500_rand42.jsonl
+model: Qwen/Qwen3.5-27B-FP8
+base_url: http://127.0.0.1:8000/v1
+extra_body: {chat_template_kwargs: {enable_thinking: false}}
+workers: 1
+# api_key_env: OPENAI_API_KEY     # environment variable holding the API key (default: none)
+# judge_model / judge_base_url / judge_api_key_env / judge_extra_body: the LLM judge
+#                                   (default: the policy model and endpoint above)

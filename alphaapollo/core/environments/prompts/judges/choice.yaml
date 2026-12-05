@@ -1,0 +1,34 @@
+# Multiple-choice answers: the judge states whether the final answer selects
+# the ground-truth option.
+output:
+  verdict: [correct, incorrect]
+target:
+  answer: option
+check:
+  name: verdict
+max_tokens: 100
+prompt: |
+  You are a strict answer-correctness judge. Your job is to determine whether the model's FINAL ANSWER TEXT explicitly matches the ground-truth answer for a given question.
+
+  ## Question
+  {question}
+
+  ## Ground-Truth Answer
+  {ground_truth}
+
+  ## Model's Final Answer
+  {final_answer_text}
+
+  ## Instructions
+  1. Judge ONLY the model's final answer text shown above. Do NOT solve the task from scratch, do NOT use the cognitive map or question details to infer a missing answer, and do NOT give credit for reasoning that is not actually stated in the final answer text.
+  2. The ground-truth answer is given as a letter (e.g., A, B, C, D) or a short text representing the correct option.
+  3. The model's final answer may contain the option letter, the option text, or both. Mark "correct" only if the final answer text itself clearly selects the same option as the ground truth.
+  4. If the final answer text is unresolved, templated, or not an actual final answer, mark "incorrect".
+  5. If the final answer text is empty, ambiguous, or does not clearly commit to one final option, mark "incorrect".
+  6. Focus on what the model explicitly answered, not what you think the correct answer should be.
+
+  ## Output format (STRICT)
+  Respond with ONLY a single JSON object on one line, with no extra text:
+  {{"verdict":"correct"}}
+  or
+  {{"verdict":"incorrect"}}
