@@ -67,6 +67,30 @@ Base on every model. With Qwen3.5-27B, Spatial Harness also improves SAT from 81
 to 83.20%, MMSI-Bench from 33.40% to 39.50% and SpatialRGPT-Bench from 48.20% to
 83.31%.
 
+#### End-to-End Multi-Benchmark Results (Without GT Map, `Qwen3.5-27B`)
+
+| Benchmark | Base VLM | Spatial Harness | Gain |
+| :--- | :---: | :---: | :---: |
+| **MindCube** (1,050 questions) | 52.70% | **71.14%** | +18.44% |
+| **SpatialRGPT-Bench** | 48.20% | **83.31%** | +35.11% |
+| **MMSI-Bench** (1,000 questions) | 33.40% | **39.50%** | +6.10% |
+| **SAT** | 81.80% | **83.20%** | +1.40% |
+
+#### MindCube Accuracy Across 7 VLMs
+
+| Backbone VLM | Base (w/o GT map) | Spatial Harness (w/o GT map) | Base (w/ GT map) | Spatial Harness (w/ GT map) |
+| :--- | :---: | :---: | :---: | :---: |
+| **Qwen2.5-VL-7B** | 35.59% | **35.71%** | 30.35% | **56.51%** |
+| **Qwen2.5-VL-32B** | 40.16% | **56.00%** | 46.35% | **83.78%** |
+| **Qwen2.5-VL-72B** | 41.46% | **55.33%** | 41.46% | **84.22%** |
+| **Qwen3.5-27B** | 52.70% | **71.14%** | 71.81% | **98.25%** |
+| **Kimi K2.5** | 50.67% | **72.67%** | 81.27% | **94.10%** |
+| **GPT-5.4-mini** | 44.25% | **59.62%** | 44.79% | **82.86%** |
+| **GLM-5V-Turbo** | 64.06% | **64.67%** | 67.46% | **89.68%** |
+
+> **Key comparisons & ablations (MindCube, `Qwen3.5-27B`):** Outperforms `pySpatial` (+7.52 pts on `Qwen3.5-27B`, +5.4% avg) and video-world-model test-time scaling (`MindJourney`); grounded physics-engine feedback outperforms multi-turn model-internal self-review (**98.25%** vs. **77.8%**). Ablation ladder: VLM Map (41.3%) -> w/o Visual (53.0%) -> w/o Text (68.4%) -> Full End-to-End (**71.14%**) -> GT Map (**98.25%**).
+
+
 ## MuJoCo Engine API
 
 The stateful physics execution backend (`alphaapollo/core/tools/mujoco_spatial.py`) can
