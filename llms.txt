@@ -1,0 +1,60 @@
+# Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines
+
+> Venue: NeurIPS 2026
+> Authors: Chentao Cao, Zhanke Zhou, Sangni Duan, Bo Han, Hang Li
+> Affiliations: TMLR Group, Hong Kong Baptist University; ByteDance Seed
+> Paper (arXiv): https://arxiv.org/abs/2611.11344
+> PDF: https://arxiv.org/pdf/2611.11344
+> Code (GitHub, Apache 2.0): https://github.com/tmlr-group/Spatial-Harness
+> Project Page: https://spatial-harness.github.io/
+> Papers with Code: https://paperswithcode.co/paper/2611.11344
+
+## One-Sentence Summary
+Spatial Harness grounds Vision-Language Model (VLM) spatial reasoning in deterministic, executable MuJoCo physics world states instead of unchecked model-internal imagination or hallucination-prone video world models.
+
+## Paradigm & Positioning
+- **Problem:** VLMs fail at multi-view 3D spatial reasoning when relying on implicit Chain-of-Thought imagination or generative video world models (e.g., MindJourney), which can hallucinate geometry and lack exact metric verification.
+- **Core Idea ("Physics Engine as the Python REPL for Spatial Reasoning"):**
+  1. **Perceiver:** Extracts textual constraints and per-view 3D visual observations (LocateAnything-3B, MoGe-2, Orient Anything V2, Reloc3r) to compile an explicit shared world state `s = (L, \Omega, C)`.
+  2. **Physics Engine (MuJoCo):** Instantiates the world state as an executable 3D scene with labeled proxies and persistent camera pose.
+  3. **Reasoner:** Interacts with the stateful `mujoco_sim` Python API (`set_camera`, `turn_left`, `turn_right`, `turn_around`, `rotate_left`, `rotate_right`, `move_forward`, `move_backward`, `move_left`, `move_right`, `get_distances`, `get_current_view`, `describe_camera_motion`, `capture_image`, `capture_image_and_metadata`) in a closed execution-feedback loop before answering.
+- **Compatibility:** Training-free and plug-and-play across both open-weight and closed-weight VLMs (Qwen2.5-VL, Qwen3.5, Kimi K2.5, GPT-5.4-mini, GLM-5V-Turbo).
+
+## Benchmark Results
+
+### End-to-End Multi-Benchmark Results (Without GT Map, Qwen3.5-27B)
+| Benchmark | Base VLM | Spatial Harness | Gain |
+| :--- | :---: | :---: | :---: |
+| MindCube (1,050 questions) | 52.70% | **71.14%** | +18.44% |
+| SpatialRGPT-Bench | 48.20% | **83.31%** | +35.11% |
+| MMSI-Bench (1,000 questions) | 33.40% | **39.50%** | +6.10% |
+| SAT | 81.80% | **83.20%** | +1.40% |
+
+### MindCube Accuracy Across 7 VLMs (Without GT Map vs. Controlled With GT Map)
+| Backbone VLM | Base (w/o GT map) | Spatial Harness (w/o GT map) | Base (w/ GT map) | Spatial Harness (w/ GT map) |
+| :--- | :---: | :---: | :---: | :---: |
+| Qwen2.5-VL-7B | 35.59% | **35.71%** | 30.35% | **56.51%** |
+| Qwen2.5-VL-32B | 40.16% | **56.00%** | 46.35% | **83.78%** |
+| Qwen2.5-VL-72B | 41.46% | **55.33%** | 41.46% | **84.22%** (2x Base) |
+| Qwen3.5-27B | 52.70% | **71.14%** | 71.81% | **98.25%** |
+| Kimi K2.5 | 50.67% | **72.67%** | 81.27% | **94.10%** |
+| GPT-5.4-mini | 44.25% | **59.62%** | 44.79% | **82.86%** |
+| GLM-5V-Turbo | 64.06% | **64.67%** | 67.46% | **89.68%** |
+
+### Key Empirical Findings & Comparisons
+- **Outperforms Prior Spatial Tool & World-Model Baselines:** Outperforms `pySpatial` (+7.52 pts on Qwen3.5-27B; +5.4% avg on MindCube) and video-world-model test-time scaling (`MindJourney`).
+- **Grounded Physics Feedback Beats Self-Review:** Given the same GT layout, executable physics feedback reaches **98.25%** vs. **77.8%** for multi-turn model-internal self-review.
+- **Ablation Ladder (MindCube, Qwen3.5-27B):** VLM Map (41.3%) -> w/o Visual (53.0%) -> w/o Text (68.4%) -> Full End-to-End (71.14%) -> GT Map (98.25%).
+
+## Key Keywords
+spatial reasoning, visual spatial intelligence, executable world state, world models, MuJoCo physics engine, test-time scaling, vision-language models (VLMs), agentic visual reasoning, thinking with images, MindCube, SpatialRGPT-Bench, MMSI-Bench, SAT, NeurIPS 2026.
+
+## Citation (BibTeX)
+```bibtex
+@inproceedings{cao2026spatialharness,
+    title={Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines},
+    author={Chentao Cao and Zhanke Zhou and Sangni Duan and Bo Han and Hang Li},
+    booktitle={NeurIPS},
+    year={2026},
+}
+```
