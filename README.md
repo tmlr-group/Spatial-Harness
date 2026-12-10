@@ -20,10 +20,11 @@
 <p align="center">
   <a href="https://spatial-harness.github.io/">Website</a> ·
   <a href="https://arxiv.org/abs/2611.11344">Paper</a> ·
+  <a href="#execution-walkthrough">Walkthrough</a> ·
   <a href="#results">Results</a> ·
+  <a href="#mujoco-engine-api">MuJoCo API</a> ·
   <a href="#install">Installation</a> ·
   <a href="#quick-start">Quick Start</a> ·
-  <a href="#documentation">Documentation</a> ·
   <a href="#citation">Citation</a>
 </p>
 
@@ -41,6 +42,18 @@ over the same scene internally.
   <img src="assets/motivation.png" width="95%" alt="Top: a VLM represents the scene implicitly and imagines the requested turn. Bottom: Spatial Harness writes an explicit world state and executes the turn in a physics engine.">
 </p>
 
+## Execution Walkthrough
+
+<p align="center">
+  <img src="assets/walkthrough.png" width="95%" alt="Multi-view MindCube question solved via compiled MuJoCo world state and two-turn stateful Python execution with rendered visual feedback.">
+</p>
+
+Given three partial input views and a multi-step spatial question, the **Perceiver**
+compiles object locations, metric bearings, and question constraints into an explicit
+MuJoCo scene. The **Reasoner** then interacts with the persistent `mujoco_sim` state
+via Python calls—executing a 180° turn, inspecting the rendered view, and turning again
+to verify what lies behind—before producing a grounded answer.
+
 ## Results
 
 <p align="center">
@@ -54,13 +67,52 @@ Base on every model. With Qwen3.5-27B, Spatial Harness also improves SAT from 81
 to 83.20%, MMSI-Bench from 33.40% to 39.50% and SpatialRGPT-Bench from 48.20% to
 83.31%.
 
+## MuJoCo Engine API
+
+The stateful physics execution backend (`alphaapollo/core/tools/mujoco_spatial.py`) can
+be used directly as a standalone Python module to compile cognitive maps or continuous
+3D metric scenes, move cameras deterministically, render headless EGL views, and query
+exact geometry:
+
+```python
+from alphaapollo.core.tools.mujoco_spatial import MuJoCoSpatialExecutor
+
+sim = MuJoCoSpatialExecutor({"output_dir": "mujoco_captures"})
+sim.set_cognitive_map({
+    "objects": [
+        {"name": "window", "position": [4, 5]},
+        {"name": "dressing table", "position": [6, 4]},
+        {"name": "grey-green decorative wall", "position": [4, 2]},
+    ],
+    "views": [
+        {"name": "View 1", "position": [4, 4], "facing": "up"},
+    ],
+})
+
+sim.set_camera([4, 4], "up")
+sim.turn_around()                      # deterministic 180° rotation; pose persists across calls
+img_path = sim.capture_image()         # headless MuJoCo render with labeled 3D proxies
+distances = sim.get_distances()        # exact metric distances from the current camera pose
+```
+
+During closed-loop VLM reasoning, the sandboxed `mujoco_sim` proxy exposes 14 engine
+methods:
+
+| Category | Methods | Purpose |
+| --- | --- | --- |
+| **Viewpoint control** | `set_camera`, `turn_left`, `turn_right`, `turn_around`, `rotate_left`, `rotate_right`, `move_forward`, `move_backward`, `move_left`, `move_right` | Update persistent camera position and heading in 3D space |
+| **Geometric measurement** | `get_distances`, `get_current_view`, `describe_camera_motion` | Query exact distances, camera pose, and relative motion between views |
+| **Rendering** | `capture_image`, `capture_image_and_metadata` | Render updated perspectives with projected object labels and metadata |
+
 ## Install
 
-The experiments, the model server and the vision services each have their own
-environment.
+### Core Environment (Recommended Starting Point)
+
+If you want to use the standalone `MuJoCoSpatialExecutor` API or run the Reasoner
+against any existing OpenAI-compatible VLM endpoint (e.g., an API or remote vLLM
+server), you only need a single environment:
 
 ```bash
-# Experiments
 conda create -n spatial-harness python==3.12 -y
 conda activate spatial-harness
 
@@ -68,6 +120,12 @@ git clone https://github.com/tmlr-group/Spatial-Harness.git
 cd Spatial-Harness
 pip install -r spatial_harness/requirements.txt
 ```
+
+<details>
+<summary><b>Optional: Local Model Server (vLLM) &amp; 5 Vision Services (for full end-to-end benchmark reproduction)</b></summary>
+
+The full end-to-end pipeline runs the local VLM server and five vision perception
+services in separate environments:
 
 ```bash
 # Model server
@@ -90,14 +148,31 @@ git clone https://github.com/SpatialVision/Orient-Anything-V2 ../Orient-Anything
 git -C ../Orient-Anything-V2 checkout 73b11c9dc83e84daeb563d0c766831f2c66b0a18
 ```
 
+</details>
+
 The [setup notes](spatial_harness/docs/setup.md) cover CUDA 12 drivers, GPU memory and
 the model revisions the paper used.
 
 ## Quick Start
 
+### Fast Try: Reasoner Only (No Vision Services Needed)
+
+To try the MuJoCo Reasoner immediately with any OpenAI-compatible VLM endpoint (no
+vision servers required), prepare MindCube and pass `--model` and `--base-url`:
+
+```bash
+bash spatial_harness/examples/run_reasoner.sh \
+    --config spatial_harness/examples/configs/mindcube_gt_map.yaml \
+    --model <your-vlm-model> \
+    --base-url <your-openai-compatible-endpoint> \
+    --output results/reasoner-mindcube-gtmap
+```
+
+### Full Benchmark Reproduction
+
 **1. Start the services.** The policy, the Perceiver's VLM and the LLM judge are all
 `Qwen/Qwen3.5-27B-FP8`, served at `http://127.0.0.1:8000/v1`. The five vision services
-listen on ports 19200–19204; only the full pipeline needs them.
+listen on ports 19200–19204; only the full end-to-end pipeline needs them.
 
 ```bash
 # in the vllm environment
@@ -110,8 +185,11 @@ RELOC3R_REPO=$PWD/../reloc3r SPATIAL_HARNESS_ORIENT_SOURCE=$PWD/../Orient-Anythi
 bash spatial_harness/vision_servers/serve_lean.sh
 ```
 
-**2. Prepare the datasets.** Download the benchmark sources and convert them; the
-prepared files land in `data/prepared/`.
+<details>
+<summary><b>2. Prepare the datasets (MindCube, MMSI-Bench, SAT, SpatialRGPT-Bench)</b></summary>
+
+Download the benchmark sources and convert them; the prepared files land in
+`data/prepared/`:
 
 ```bash
 hf download MLL-Lab/MindCube data.zip --repo-type dataset --revision 9c941b46a6bd65b6914669ef7a579948fc9c8467 --local-dir data/raw/mindcube
@@ -131,6 +209,8 @@ SAT_VAL_PARQUET=$PWD/data/raw/sat/SAT_val.parquet \
 SPATIALRGPT_ROOT=$PWD/data/raw/spatialrgpt \
 bash spatial_harness/examples/prepare_datasets.sh
 ```
+
+</details>
 
 **3. Run.** Each script runs one method on one dataset configuration and scores every
 answer with the LLM judge.
