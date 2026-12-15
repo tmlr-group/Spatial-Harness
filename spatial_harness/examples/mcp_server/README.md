@@ -1,6 +1,10 @@
 # Spatial Harness MCP Server (MuJoCo 3D Spatial Tools)
 
-Give **Claude Desktop**, **Claude Code**, **Cursor**, **Codex**, or any MCP-compatible agent a deterministic **MuJoCo 3D physics engine** (`14 spatial execution tools` + scene compilers) in under 1 minute—no GPU or vision servers required.
+[![Spatial Harness MCP server](https://glama.ai/mcp/servers/tmlr-group/Spatial-Harness/badges/score.svg)](https://glama.ai/mcp/servers/tmlr-group/Spatial-Harness)
+
+Give **Claude Desktop**, **Claude Code**, **Cursor**, **Codex**, or any MCP-compatible agent a deterministic **MuJoCo 3D physics engine** (`14 spatial execution tools` + scene compilers) in under 1 minute, with no GPU or vision servers required.
+
+Browse the server's tool definitions, quality score, and test it online using [MCP Inspector on Glama](https://glama.ai/mcp/servers/tmlr-group/Spatial-Harness).
 
 ## Install (Single Lightweight Environment)
 

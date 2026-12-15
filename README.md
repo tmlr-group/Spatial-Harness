@@ -165,7 +165,7 @@ python spatial_harness/examples/mcp_server/smoke_test.py
 claude mcp add spatial-harness-mujoco -- python /abs/path/to/Spatial-Harness/spatial_harness/examples/mcp_server/server.py
 ```
 
-See [`spatial_harness/examples/mcp_server/README.md`](spatial_harness/examples/mcp_server/README.md) for Claude Desktop, Cursor, and Codex config snippets.
+See [`spatial_harness/examples/mcp_server/README.md`](spatial_harness/examples/mcp_server/README.md) for Claude Desktop, Cursor, and Codex config snippets, or browse the server tools and quality checks on [Glama](https://glama.ai/mcp/servers/tmlr-group/Spatial-Harness).
 
 ## Install
 
