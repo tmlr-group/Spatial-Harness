@@ -1,0 +1,6 @@
+gradio>=5.0.0
+mujoco>=3.2.0
+numpy>=1.26.0
+opencv-python-headless>=4.10.0
+pillow>=10.0.0
+pydantic>=2.7.0
