@@ -20,12 +20,25 @@
 <p align="center">
   <a href="https://spatial-harness.github.io/">Website</a> ·
   <a href="https://arxiv.org/abs/2611.11344">Paper</a> ·
+  <a href="#interactive-demo--mcp-server">Interactive Demo &amp; MCP</a> ·
   <a href="#execution-walkthrough">Walkthrough</a> ·
   <a href="#results">Results</a> ·
   <a href="#mujoco-engine-api">MuJoCo API</a> ·
   <a href="#install">Installation</a> ·
   <a href="#quick-start">Quick Start</a> ·
   <a href="#citation">Citation</a>
+</p>
+
+<p align="center">
+  <a href="https://colab.research.google.com/github/tmlr-group/Spatial-Harness/blob/main/spatial_harness/examples/colab_demo.ipynb">
+    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
+  </a>
+  <a href="https://huggingface.co/spaces/Aboriginer/Spatial-Harness">
+    <img src="https://img.shields.io/badge/🤗%20Hugging%20Face-Interactive%20Demo-blue" alt="Hugging Face Space">
+  </a>
+  <a href="spatial_harness/examples/mcp_server/README.md">
+    <img src="https://img.shields.io/badge/MCP%20Server-14%20MuJoCo%20Tools-emerald" alt="MCP Server">
+  </a>
 </p>
 
 **Spatial Harness** lets a vision-language model (VLM) execute spatial reasoning
@@ -127,6 +140,32 @@ methods:
 | **Viewpoint control** | `set_camera`, `turn_left`, `turn_right`, `turn_around`, `rotate_left`, `rotate_right`, `move_forward`, `move_backward`, `move_left`, `move_right` | Update persistent camera position and heading in 3D space |
 | **Geometric measurement** | `get_distances`, `get_current_view`, `describe_camera_motion` | Query exact distances, camera pose, and relative motion between views |
 | **Rendering** | `capture_image`, `capture_image_and_metadata` | Render updated perspectives with projected object labels and metadata |
+
+## Interactive Demo & MCP Server
+
+Try Spatial Harness's stateful MuJoCo physics engine with **zero GPU or vision-server setup**:
+
+### 1. 1-Click Colab & Local Gradio Demo (5 Authentic MindCube Scenes)
+- **Google Colab (Live MuJoCo, Free):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tmlr-group/Spatial-Harness/blob/main/spatial_harness/examples/colab_demo.ipynb) — runs all 5 real MindCube multi-view cases + an editable sandbox directly in Colab (`spatial_harness/examples/colab_demo.ipynb`).
+- **Interactive Web Walkthrough:** Try the zero-latency walkthrough on the [Project Page](https://spatial-harness.github.io/#interactive-demo) or [Hugging Face Space](https://huggingface.co/spaces/Aboriginer/Spatial-Harness).
+- **Run Full Live Gradio Demo + Python REPL Locally:**
+  ```bash
+  pip install -r spatial_harness/examples/hf_space/requirements.txt
+  python spatial_harness/examples/hf_space/app.py
+  ```
+
+### 2. Lightweight MuJoCo MCP Server (Claude Code / Claude Desktop / Cursor / Codex)
+Expose `MuJoCoSpatialExecutor` (scene compilation + all 14 stateful MuJoCo spatial tools) to any MCP-compatible AI agent in **under 200 lines** ([`spatial_harness/examples/mcp_server/server.py`](spatial_harness/examples/mcp_server/server.py)):
+
+```bash
+pip install -r spatial_harness/examples/mcp_server/requirements.txt
+# Quick smoke test
+python spatial_harness/examples/mcp_server/smoke_test.py
+# Add to Claude Code
+claude mcp add spatial-harness-mujoco -- python /abs/path/to/Spatial-Harness/spatial_harness/examples/mcp_server/server.py
+```
+
+See [`spatial_harness/examples/mcp_server/README.md`](spatial_harness/examples/mcp_server/README.md) for Claude Desktop, Cursor, and Codex config snippets.
 
 ## Install
 
