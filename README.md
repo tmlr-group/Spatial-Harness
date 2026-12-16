@@ -39,6 +39,7 @@
   <a href="spatial_harness/examples/mcp_server/README.md">
     <img src="https://img.shields.io/badge/MCP%20Server-14%20MuJoCo%20Tools-emerald" alt="MCP Server">
   </a>
+  <a href="#-alpha-systems"><img src="https://img.shields.io/badge/Alpha-Systems-405B78?style=flat-square" alt="Alpha Systems"></a>
 </p>
 
 **Spatial Harness** lets a vision-language model (VLM) execute spatial reasoning
@@ -323,6 +324,16 @@ you evaluate another model.
 
 - [Setup notes](spatial_harness/docs/setup.md): CUDA 12 drivers, GPU memory, model revisions, run settings
 - [Entry layout](spatial_harness/README.md): the three entries and where their code lives
+
+## 🔗 Alpha Systems
+
+Spatial Harness extends AlphaApollo with a persistent MuJoCo scene that a model can query and explore. [AlphaApollo’s robotics examples](https://github.com/tmlr-group/AlphaApollo/tree/main/examples/robotics) show how agents use visual observations to plan and act.
+
+| System | Role in the self-improvement loop |
+| :---: | :--- |
+| [<img src="https://raw.githubusercontent.com/AndrewZhou924/AndrewZhou924/35390eceba33069cba072776d42c10350629ca45/assets/alphaapollo-logo.svg" width="40" height="40" alt=""><br>**AlphaApollo**](https://github.com/tmlr-group/AlphaApollo) | **Reason**<br>Solve tasks with foundation models, tools, and skills. |
+| [<img src="https://raw.githubusercontent.com/AndrewZhou924/AndrewZhou924/35390eceba33069cba072776d42c10350629ca45/assets/alphadiana-logo.svg" width="40" height="40" alt=""><br>**AlphaDiana**](https://github.com/tmlr-group/AlphaDiana) | **Measure**<br>Evaluate results, diagnose failures, and track costs. |
+| [<img src="https://raw.githubusercontent.com/AndrewZhou924/AndrewZhou924/35390eceba33069cba072776d42c10350629ca45/assets/alphahebe-logo.svg" width="40" height="40" alt=""><br>**AlphaHebe**](https://github.com/tmlr-group/AlphaHebe) | **Improve**<br>Use feedback to refine the model or harness for the next run. |
 
 ## Citation
 
